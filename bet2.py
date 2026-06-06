@@ -1,5 +1,5 @@
 from calisma_1 import *
-diziler=[['Ali','Veli','Hasan','Cemal','Sıla','Damla'],         #BURAK ŞAHİN TARAFINDAN KODLANMIŞTIR
+diziler=[['Ali','Veli','Hasan','Cemal','Sıla','Damla'], 
 ['Hasan','Cemal','Ali'],['Sıla','Damla'],['Ali','Veli','Hasan','Ali','Veli','Hasan','Cemal','Sıla'],['Ali','Veli','Hasan','Cemal','Damla'],['Ali']]
 print("**************************")
 def betik2(listem):
