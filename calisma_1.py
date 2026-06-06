@@ -1,12 +1,12 @@
 dizi = ['Ali','Eren','Metin','Burak']
-print(len(dizi))                    #BURAK ŞAHİN TARAFINDAN KODLANDI
+print(len(dizi))                   
 print("----------------------------")
 try:
     sayac = 0
     while True:
         print(dizi[sayac])
         print(sayac)
-        sayac+=1                    #sayac=sayac+1 ikisi de aynı şeydir.
+        sayac+=1                   
 except:
     pass
 def betik (listem):
